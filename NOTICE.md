@@ -23,6 +23,6 @@ The name "Onulipi" and its logo (`branding/`) belong to the author; please do no
 | llama.cpp | MIT | installed by setup |
 | LibreOffice | MPL-2.0 | installed by setup |
 
-## Social preview image
+## Pictures
 
-The Bangla lettering in `docs/images/social-preview.png` is set in Li Ador Noirrit by Lipighor Font Foundry. The font itself is not included here.
+The Bangla lettering in the pictures under `docs/images` is set in Li Ador Noirrit by Lipighor Font Foundry. The font itself is not included here.
