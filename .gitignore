@@ -1,0 +1,25 @@
+# models
+models/
+*.gguf
+*.traineddata
+# books and results
+*.pdf
+*.docx
+*.zip
+output/
+data/
+work/
+# runtime
+.venv/
+__pycache__/
+*.sqlite
+*.db
+*.log
+.env
+.DS_Store
+# secrets
+.own-subscription
+.env.*
+*.pem
+*.key
+.claude/settings.local.json

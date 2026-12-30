@@ -1,0 +1,10 @@
+fastapi==0.170.2
+fonttools==4.69.1
+httpx==0.29.0
+lxml==6.2.1
+numpy==2.6.0
+opencv-python-headless==5.1.0.95
+pymupdf==2.3
+python-docx==1.2.0
+requests==2.34.2
+uvicorn==0.58.0
