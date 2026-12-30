@@ -22,3 +22,7 @@ The name "Onulipi" and its logo (`branding/`) belong to the author; please do no
 | Nuqta-Arabic-OCR model | Apache-2.0 | downloaded by setup |
 | llama.cpp | MIT | installed by setup |
 | LibreOffice | MPL-2.0 | installed by setup |
+
+## Social preview image
+
+The Bangla lettering in `docs/images/social-preview.png` is set in Li Ador Noirrit by Lipighor Font Foundry. The font itself is not included here.
