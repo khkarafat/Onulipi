@@ -1,5 +1,5 @@
 #!/bin/bash
-# সর্বশেষ ভার্সন নামায়। আপনার বই ও সংশোধন যেমন আছে তেমনই থাকে।
+# Downloads the latest version. Your books and corrections stay as they are.
 cd "$(dirname "$0")" || exit 1
 ONULIPI_DIR="$PWD" bash -c "$(curl -fsSL https://raw.githubusercontent.com/khkarafat/Onulipi/main/install.sh)" install
-read -r -p "জানালা বন্ধ করতে Enter চাপুন "
+read -r -p "Press Return to close / বন্ধ করতে Return চাপুন "

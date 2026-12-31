@@ -1,6 +1,6 @@
-# Copyright and licences
+# Copyright and licenses
 
-**Onulipi (অনুলিপি)**
+**Onulipi**
 Copyright © 2026 Khaled Hasan Khan Arafat.
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
@@ -8,11 +8,11 @@ General Public License, version 3, as published by the Free Software Foundation 
 no warranty.
 
 In plain words: anyone may use, copy and change it, but must keep this copyright notice, and anyone who
-distributes a changed version (or offers it as a service) must publish its source under the same licence.
+distributes a changed version (or offers it as a service) must publish its source under the same license.
 The name "Onulipi" and its logo (`branding/`) belong to the author; please do not use them for a different product.
 
 ## Material by others
-| Part | Licence | Where |
+| Part | License | Where |
 |---|---|---|
 | PyMuPDF (Artifex) | AGPL-3.0 | installed by setup; the reason this project is AGPL |
 | Kalpurush font (Tanbin Islam Siyam, Avro project) | SIL Open Font License | `fonts/OFL-Kalpurush.txt` |

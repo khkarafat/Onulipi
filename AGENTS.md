@@ -1,7 +1,8 @@
 # For an AI assistant installing or maintaining Onulipi
 
-Onulipi (অনুলিপি) is a local web app for Apple Silicon Macs: PDF book to editable Word, Bangla + Arabic + English.
+Onulipi is a local web app for Apple Silicon Macs: PDF book to editable Word, Bangla + Arabic + English.
 The person may not be technical: give one step at a time, in their language.
+The app's interface is in Bangla; `docs/USER_GUIDE.md` explains the buttons in English.
 
 ## Install
 1. Check `uname -m` is `arm64` and about 4 GB is free. Otherwise stop and say why. Windows and Intel Macs do not work.
